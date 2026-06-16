@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Apex Detailing — Precision Auto Care</title>
+<meta name="description" content="Apex Detailing offers premium mobile and in-studio car detailing, ceramic coating, and paint correction for discerning drivers." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0B0F14',
+          panel: '#10151C',
+          steel: '#1E293B',
+          slate2: '#334155',
+          accent: '#DC2626',
+          accentLight: '#F87171',
+        },
+        fontFamily: {
+          display: ['Bebas Neue', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background-color: #0B0F14; color: #F1F5F9; }
+  .font-display { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.02em; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+  .text-balance { text-wrap: balance; }
+  .clip-diagonal { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); }
+</style>
+</head>
+<body class="bg-ink text-slate-100 antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 bg-accent text-white px-4 py-2 rounded">Skip to content</a>
+
+<!-- NAVBAR -->
+<header class="fixed top-4 left-4 right-4 z-40">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between gap-4 bg-panel/80 backdrop-blur-md border border-white/10 rounded-2xl px-5 py-3 shadow-lg shadow-black/40" aria-label="Primary">
+    <a href="#main" class="flex items-center gap-2 font-display text-2xl tracking-wide cursor-pointer">
+      <svg class="w-7 h-7 text-accent" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <rect x="2.5" y="13" width="19" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="7" cy="19.5" r="1.4" fill="currentColor"/>
+        <circle cx="17" cy="19.5" r="1.4" fill="currentColor"/>
+      </svg>
+      APEX <span class="text-accent">DETAILING</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+      <li><a href="#services" class="hover:text-white transition-colors duration-200 cursor-pointer">Services</a></li>
+      <li><a href="#gallery" class="hover:text-white transition-colors duration-200 cursor-pointer">Gallery</a></li>
+      <li><a href="#pricing" class="hover:text-white transition-colors duration-200 cursor-pointer">Pricing</a></li>
+      <li><a href="#reviews" class="hover:text-white transition-colors duration-200 cursor-pointer">Reviews</a></li>
+      <li><a href="#contact" class="hover:text-white transition-colors duration-200 cursor-pointer">Contact</a></li>
+    </ul>
+    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-accent hover:bg-red-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accentLight focus:ring-offset-2 focus:ring-offset-ink">
+      Book Now
+    </a>
+    <button id="menuBtn" class="md:hidden p-2 -m-2 text-slate-200 cursor-pointer" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden mt-2 max-w-6xl mx-auto bg-panel/95 backdrop-blur-md border border-white/10 rounded-2xl px-5 py-4 flex flex-col gap-3 text-slate-200">
+    <a href="#services" class="py-2 cursor-pointer">Services</a>
+    <a href="#gallery" class="py-2 cursor-pointer">Gallery</a>
+    <a href="#pricing" class="py-2 cursor-pointer">Pricing</a>
+    <a href="#reviews" class="py-2 cursor-pointer">Reviews</a>
+    <a href="#contact" class="py-2 cursor-pointer">Contact</a>
+    <a href="#contact" class="mt-1 inline-flex justify-center bg-accent text-white font-semibold py-2.5 rounded-xl cursor-pointer">Book Now</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="relative pt-40 pb-28 px-4 overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=2000&auto=format&fit=crop"
+           alt="Glossy black detailed car under studio lighting in a dark showroom"
+           class="w-full h-full object-cover opacity-40" loading="eager" />
+      <div class="absolute inset-0 bg-gradient-to-b from-ink via-ink/80 to-ink"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto relative z-10 text-center">
+      <p class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-accentLight bg-accent/10 border border-accent/30 rounded-full px-4 py-1.5">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+        Rated 4.9/5 · 1,200+ vehicles detailed
+      </p>
+
+      <h1 class="font-display text-balance mt-6 text-5xl sm:text-6xl md:text-7xl leading-[0.95] tracking-wide">
+        PRECISION DETAILING<br />
+        <span class="text-accent">FOR VEHICLES THAT</span><br />
+        DESERVE BETTER
+      </h1>
+
+      <p class="text-balance mt-6 max-w-2xl mx-auto text-slate-300 text-lg leading-relaxed">
+        Mobile and in-studio ceramic coating, paint correction, and interior restoration. We bring showroom finish wherever your car lives.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-red-700 text-white font-semibold px-7 py-3.5 rounded-xl text-base transition-colors duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accentLight focus:ring-offset-2 focus:ring-offset-ink">
+          Get a Free Quote
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#gallery" class="inline-flex items-center justify-center gap-2 border border-white/20 hover:border-white/40 hover:bg-white/5 text-slate-100 font-semibold px-7 py-3.5 rounded-xl text-base transition-colors duration-200 cursor-pointer">
+          View Our Work
+        </a>
+      </div>
+
+      <div class="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-3xl mx-auto">
+        <div>
+          <p class="font-display text-3xl text-white">1,200+</p>
+          <p class="text-sm text-slate-400 mt-1">Cars Detailed</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl text-white">9 yrs</p>
+          <p class="text-sm text-slate-400 mt-1">In Business</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl text-white">4.9★</p>
+          <p class="text-sm text-slate-400 mt-1">Average Rating</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl text-white">5-Yr</p>
+          <p class="text-sm text-slate-400 mt-1">Coating Warranty</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-24 px-4 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl">
+        <p class="text-accentLight text-sm font-semibold uppercase tracking-[0.2em]">What We Offer</p>
+        <h2 class="font-display text-4xl sm:text-5xl mt-3 text-balance">SERVICES BUILT FOR EVERY FINISH</h2>
+        <p class="text-slate-400 mt-4 leading-relaxed">From a quick refresh to full paint correction and protection, every package is performed by trained technicians using premium products.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12l2-7h14l2 7M5 12h14v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-6z" stroke-linejoin="round"/><circle cx="7.5" cy="16.5" r="1"/><circle cx="16.5" cy="16.5" r="1"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Exterior Detail</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">Hand wash, clay bar decontamination, and machine polish to restore depth and gloss.</p>
+        </article>
+
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Ceramic Coating</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">Multi-layer nano-ceramic protection with up to 5 years of hydrophobic gloss and UV resistance.</p>
+        </article>
+
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v10H4z" stroke-linejoin="round"/><path d="M8 19h8M9 15v4M15 15v4" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Interior Restoration</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">Deep extraction cleaning, leather conditioning, and odor elimination for a like-new cabin.</p>
+        </article>
+
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4" stroke-linecap="round"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Paint Correction</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">Multi-stage compounding and polishing to remove swirls, oxidation, and fine scratches.</p>
+        </article>
+
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13" stroke-linejoin="round"/><rect x="2.5" y="13" width="19" height="6" rx="1.5"/><circle cx="7" cy="19.5" r="1.2" fill="currentColor"/><circle cx="17" cy="19.5" r="1.2" fill="currentColor"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Mobile Detailing</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">We bring the full studio setup to your home or office — no need to drop off your car.</p>
+        </article>
+
+        <article class="group bg-panel border border-white/10 rounded-2xl p-7 hover:border-accent/40 transition-colors duration-200">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-5">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4z" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="text-xl font-semibold">Paint Protection Film</h3>
+          <p class="text-slate-400 mt-2 leading-relaxed text-sm">Self-healing PPF on high-impact zones to guard against rock chips and road debris.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-24 px-4 border-t border-white/5 bg-panel/40">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-end justify-between flex-wrap gap-4">
+        <div class="max-w-xl">
+          <p class="text-accentLight text-sm font-semibold uppercase tracking-[0.2em]">Our Work</p>
+          <h2 class="font-display text-4xl sm:text-5xl mt-3 text-balance">BEFORE THE SHINE, AFTER THE SHINE</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+        <img class="rounded-xl object-cover w-full h-48 md:h-64 hover:opacity-90 transition-opacity duration-200" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=900&auto=format&fit=crop" alt="Red sports car with mirror-like polished paint finish" loading="lazy" />
+        <img class="rounded-xl object-cover w-full h-48 md:h-64 hover:opacity-90 transition-opacity duration-200" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=900&auto=format&fit=crop" alt="Detailer applying ceramic coating to a car hood" loading="lazy" />
+        <img class="rounded-xl object-cover w-full h-48 md:h-64 hover:opacity-90 transition-opacity duration-200" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=900&auto=format&fit=crop" alt="Clean detailed car interior with leather seats" loading="lazy" />
+        <img class="rounded-xl object-cover w-full h-48 md:h-64 hover:opacity-90 transition-opacity duration-200" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=900&auto=format&fit=crop" alt="Close-up of water beading on a freshly coated car surface" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-24 px-4 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-accentLight text-sm font-semibold uppercase tracking-[0.2em]">Packages</p>
+        <h2 class="font-display text-4xl sm:text-5xl mt-3 text-balance">SIMPLE, TRANSPARENT PRICING</h2>
+        <p class="text-slate-400 mt-4 leading-relaxed">Every package includes a full inspection and photo report. No hidden fees.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12 items-stretch">
+        <div class="bg-panel border border-white/10 rounded-2xl p-8 flex flex-col">
+          <h3 class="text-lg font-semibold text-slate-200">Essential</h3>
+          <p class="mt-4"><span class="font-display text-4xl">$129</span><span class="text-slate-400 text-sm"> / detail</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300 flex-1">
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Hand wash & dry</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Interior vacuum & wipe-down</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tire shine & window clean</li>
+          </ul>
+          <a href="#contact" class="mt-8 inline-flex justify-center border border-white/20 hover:border-white/40 hover:bg-white/5 font-semibold py-3 rounded-xl transition-colors duration-200 cursor-pointer">Choose Plan</a>
+        </div>
+
+        <div class="bg-gradient-to-b from-accent/15 to-panel border border-accent/40 rounded-2xl p-8 flex flex-col relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-accent text-white text-xs font-semibold px-3 py-1 rounded-full">Most Popular</span>
+          <h3 class="text-lg font-semibold text-slate-200">Signature</h3>
+          <p class="mt-4"><span class="font-display text-4xl">$289</span><span class="text-slate-400 text-sm"> / detail</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300 flex-1">
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Essential</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Clay bar decontamination</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>One-step machine polish</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>6-month sealant</li>
+          </ul>
+          <a href="#contact" class="mt-8 inline-flex justify-center bg-accent hover:bg-red-700 text-white font-semibold py-3 rounded-xl transition-colors duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accentLight focus:ring-offset-2 focus:ring-offset-ink">Choose Plan</a>
+        </div>
+
+        <div class="bg-panel border border-white/10 rounded-2xl p-8 flex flex-col">
+          <h3 class="text-lg font-semibold text-slate-200">Concours</h3>
+          <p class="mt-4"><span class="font-display text-4xl">$649</span><span class="text-slate-400 text-sm"> / detail</span></p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300 flex-1">
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Signature</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Multi-stage paint correction</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>5-year ceramic coating</li>
+            <li class="flex gap-2"><svg class="w-5 h-5 text-accent flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>Full interior deep clean</li>
+          </ul>
+          <a href="#contact" class="mt-8 inline-flex justify-center border border-white/20 hover:border-white/40 hover:bg-white/5 font-semibold py-3 rounded-xl transition-colors duration-200 cursor-pointer">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews" class="py-24 px-4 border-t border-white/5 bg-panel/40">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-accentLight text-sm font-semibold uppercase tracking-[0.2em]">Trusted By Drivers</p>
+        <h2 class="font-display text-4xl sm:text-5xl mt-3 text-balance">WHAT OUR CLIENTS SAY</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        <figure class="bg-panel border border-white/10 rounded-2xl p-7">
+          <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+          </div>
+          <blockquote class="text-slate-300 text-sm leading-relaxed">"Apex brought my 10-year-old paint back to life. The ceramic coating still beads water perfectly two years later."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <img class="w-9 h-9 rounded-full object-cover" src="https://i.pravatar.cc/72?img=15" alt="" />
+            <div class="text-sm"><p class="font-semibold text-slate-100">Marcus T.</p><p class="text-slate-500">Audi RS5 Owner</p></div>
+          </figcaption>
+        </figure>
+
+        <figure class="bg-panel border border-white/10 rounded-2xl p-7">
+          <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+          </div>
+          <blockquote class="text-slate-300 text-sm leading-relaxed">"Mobile service was a game changer. They showed up, set up in my driveway, and the car looked better than the dealership delivery."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <img class="w-9 h-9 rounded-full object-cover" src="https://i.pravatar.cc/72?img=32" alt="" />
+            <div class="text-sm"><p class="font-semibold text-slate-100">Priya S.</p><p class="text-slate-500">Tesla Model 3 Owner</p></div>
+          </figcaption>
+        </figure>
+
+        <figure class="bg-panel border border-white/10 rounded-2xl p-7">
+          <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3 5.7 20.7 8 13.6 2 9.2h7.6z"/></svg>
+          </div>
+          <blockquote class="text-slate-300 text-sm leading-relaxed">"The Concours package fixed years of neglected swirl marks. Paint depth is incredible under direct sun now."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <img class="w-9 h-9 rounded-full object-cover" src="https://i.pravatar.cc/72?img=47" alt="" />
+            <div class="text-sm"><p class="font-semibold text-slate-100">Daniel K.</p><p class="text-slate-500">Porsche 911 Owner</p></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="py-24 px-4 border-t border-white/5">
+    <div class="max-w-4xl mx-auto bg-gradient-to-br from-steel to-panel border border-white/10 rounded-3xl p-10 sm:p-14 text-center clip-diagonal">
+      <h2 class="font-display text-4xl sm:text-5xl text-balance">READY FOR A FLAWLESS FINISH?</h2>
+      <p class="text-slate-300 mt-4 max-w-xl mx-auto leading-relaxed">Tell us about your vehicle and we'll get back to you within one business hour with a custom quote.</p>
+
+      <form class="mt-10 max-w-lg mx-auto grid gap-4 text-left" action="#" method="post">
+        <div>
+          <label for="name" class="block text-sm font-medium text-slate-300 mb-1.5">Full name</label>
+          <input id="name" name="name" type="text" required autocomplete="name"
+                 class="w-full bg-ink border border-white/15 rounded-xl px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent" placeholder="Jane Smith" />
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-300 mb-1.5">Email address</label>
+          <input id="email" name="email" type="email" required autocomplete="email"
+                 class="w-full bg-ink border border-white/15 rounded-xl px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent" placeholder="jane@email.com" />
+        </div>
+        <div>
+          <label for="vehicle" class="block text-sm font-medium text-slate-300 mb-1.5">Vehicle make & model</label>
+          <input id="vehicle" name="vehicle" type="text" autocomplete="off"
+                 class="w-full bg-ink border border-white/15 rounded-xl px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent" placeholder="2023 BMW M3" />
+        </div>
+        <button type="submit"
+                class="mt-2 inline-flex items-center justify-center gap-2 bg-accent hover:bg-red-700 disabled:opacity-60 disabled:cursor-not-allowed text-white font-semibold px-7 py-3.5 rounded-xl transition-colors duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accentLight focus:ring-offset-2 focus:ring-offset-panel">
+          Request My Quote
+        </button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-white/5 px-4 py-12">
+  <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+    <div class="flex items-center gap-2 font-display text-xl tracking-wide">
+      <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <rect x="2.5" y="13" width="19" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      APEX <span class="text-accent">DETAILING</span>
+    </div>
+    <p class="text-sm text-slate-500">© 2026 Apex Detailing. All rights reserved.</p>
+    <div class="flex items-center gap-4 text-slate-400">
+      <a href="#" aria-label="Instagram" class="hover:text-white transition-colors duration-200 cursor-pointer">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm0 2h10c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3zm5 3.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 2A2.5 2.5 0 1 1 9.5 12 2.5 2.5 0 0 1 12 9.5zM17.5 6a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
+      </a>
+      <a href="#" aria-label="Facebook" class="hover:text-white transition-colors duration-200 cursor-pointer">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+</script>
+</body>
+</html>
